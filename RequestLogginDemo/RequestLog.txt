@@ -1,0 +1,84 @@
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /
+Host: localhost:7022
+Request Processing Time: 219 ms
+------Request Logging Middleware Stop------
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /lib/bootstrap/dist/css/bootstrap.min.css
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /lib/jquery/dist/jquery.min.js
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /lib/bootstrap/dist/js/bootstrap.bundle.min.js
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /RequestLogginDemo.styles.css
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /css/site.css
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /js/site.js
+Host: localhost:7022
+Request Processing Time: 129 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 127 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 130 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 142 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 143 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 146 ms
+------Request Logging Middleware Stop------
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /
+Host: localhost:7022
+Request Processing Time: 210 ms
+------Request Logging Middleware Stop------
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /lib/bootstrap/dist/js/bootstrap.bundle.min.js
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /lib/jquery/dist/jquery.min.js
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /RequestLogginDemo.styles.css
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /lib/bootstrap/dist/css/bootstrap.min.css
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /css/site.css
+Host: localhost:7022
+------Request Logging Middleware Start------
+Request Method: GET
+Request Path: /js/site.js
+Host: localhost:7022
+Request Processing Time: 63 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 63 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 63 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 75 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 76 ms
+------Request Logging Middleware Stop------
+Request Processing Time: 80 ms
+------Request Logging Middleware Stop------

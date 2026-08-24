@@ -1,0 +1,25 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model IEnumerable<RequestLogginDemo.Models.District>
+<h1>List of Districts</h1>
+<table class="table table-striped table-dark">
+    <thead>
+        <tr>
+            <th>District Id</th>
+            <th>District Name</th>
+        </tr>
+        
+    </thead>
+    <tbody>
+        @foreach(var d in Model)
+        {
+            <tr>
+                <td>@d.DistId</td>
+                <td>@d.DistName</td>
+            </tr>
+        }
+    </tbody>
+</table>
